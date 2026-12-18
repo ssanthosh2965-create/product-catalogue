@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Earbuds",
+    "category": "Electronics",
+    "price": 1999,
+    "rating": 4.5,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2393c5fd%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%236366f1%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%F0%9F%8E%A7%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 3499,
+    "rating": 4.3,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2393c5fd%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%236366f1%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%E2%8C%9A%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": 3,
+    "name": "Power Bank 10000mAh",
+    "category": "Electronics",
+    "price": 1299,
+    "rating": 4.4,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2393c5fd%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%236366f1%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%F0%9F%94%8B%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": 4,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 1799,
+    "rating": 4.2,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2393c5fd%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%236366f1%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%F0%9F%94%8A%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": 5,
+    "name": "Canvas Backpack",
+    "category": "Fashion",
+    "price": 899,
+    "rating": 4.1,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f9a8d4%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e11d48%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%F0%9F%8E%92%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": 6,
+    "name": "Sunglasses",
+    "category": "Fashion",
+    "price": 599,
+    "rating": 4.0,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f9a8d4%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e11d48%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%F0%9F%95%B6%EF%B8%8F%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": 7,
+    "name": "Running Shoes",
+    "category": "Fashion",
+    "price": 2499,
+    "rating": 4.6,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23f9a8d4%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23e11d48%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%F0%9F%91%9F%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": 8,
+    "name": "Ceramic Coffee Mug",
+    "category": "Home",
+    "price": 249,
+    "rating": 4.2,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2386efac%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d9488%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%E2%98%95%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": 9,
+    "name": "LED Desk Lamp",
+    "category": "Home",
+    "price": 799,
+    "rating": 4.5,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2386efac%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d9488%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%F0%9F%92%A1%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": 10,
+    "name": "Plant Pot",
+    "category": "Home",
+    "price": 349,
+    "rating": 4.3,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%2386efac%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%230d9488%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%F0%9F%AA%B4%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": 11,
+    "name": "Notebook Set",
+    "category": "Books",
+    "price": 199,
+    "rating": 4.4,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fde68a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f97316%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%F0%9F%93%93%3C%2Ftext%3E%3C%2Fsvg%3E"
+  },
+  {
+    "id": 12,
+    "name": "Python Handbook",
+    "category": "Books",
+    "price": 499,
+    "rating": 4.7,
+    "image": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20400%20300%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fde68a%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23f97316%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%22400%22%20height%3D%22300%22%20fill%3D%22url%28%23g%29%22%2F%3E%3Ccircle%20cx%3D%22330%22%20cy%3D%2250%22%20r%3D%2270%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.18%22%2F%3E%3Ccircle%20cx%3D%2260%22%20cy%3D%22270%22%20r%3D%2290%22%20fill%3D%22%23ffffff%22%20fill-opacity%3D%220.15%22%2F%3E%3Ctext%20x%3D%22200%22%20y%3D%22195%22%20font-size%3D%22130%22%20text-anchor%3D%22middle%22%3E%F0%9F%93%98%3C%2Ftext%3E%3C%2Fsvg%3E"
+  }
+]
