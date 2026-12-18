@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Product Catalogue</title>
+  <meta name="description" content="Browse products with live search, category filter, sorting and a shopping cart.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div>
+        <h1><span class="logo" aria-hidden="true">&#128717;&#65039;</span> Product Catalogue</h1>
+        <p class="subtitle">Search, filter and sort, then add items to your cart.</p>
+      </div>
+      <a class="cart-link" href="#cart">
+        <span aria-hidden="true">&#128722;</span> Cart (<span id="cart-badge">0</span>)
+      </a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="controls" aria-labelledby="filters-title">
+      <h2 id="filters-title" class="sr-only">Search, filter and sort</h2>
+      <form id="filters" role="search" novalidate>
+        <div class="control">
+          <label for="search">Search by name</label>
+          <input type="search" id="search" name="search" placeholder="e.g. earbuds" autocomplete="off">
+        </div>
+
+        <div class="control">
+          <label for="category">Category</label>
+          <select id="category" name="category">
+            <option value="all">All categories</option>
+          </select>
+        </div>
+
+        <div class="control">
+          <label for="sort">Sort by</label>
+          <select id="sort" name="sort">
+            <option value="default">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Rating: best first</option>
+          </select>
+        </div>
+
+        <button type="button" id="reset-filters" class="btn btn-light">Clear filters</button>
+      </form>
+    </section>
+
+    <div class="layout">
+      <section class="products" aria-labelledby="products-title">
+        <h2 id="products-title">Products</h2>
+        <p id="result-count" class="result-count" role="status" aria-live="polite"></p>
+        <p id="load-status" class="notice" role="status" hidden></p>
+        <p id="empty-message" class="notice notice-empty" hidden></p>
+        <ul id="product-grid" class="grid"></ul>
+      </section>
+
+      <aside id="cart" class="cart" aria-labelledby="cart-title">
+        <h2 id="cart-title">Your cart</h2>
+        <p id="cart-status" class="sr-only" role="status" aria-live="polite"></p>
+        <p id="cart-empty" class="cart-empty">Your cart is empty. Add something you like!</p>
+        <ul id="cart-items" class="cart-items"></ul>
+
+        <div id="cart-summary" class="cart-summary" hidden>
+          <p class="summary-row"><span>Items</span> <strong id="cart-count">0</strong></p>
+          <p class="summary-row summary-total"><span>Total</span> <strong id="cart-total">&#8377;0</strong></p>
+          <button type="button" id="clear-cart" class="btn btn-light">Empty cart</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>&copy; 2026 Santhosh. All products are made up for practice.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
